@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo da Forca</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon com emoji 🎮 -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>">
+</head>
+<body>
+  <h1>💀 JOGO DA FORCA 💀</h1>
+  
+  <!-- Seletor de tema -->
+  <div class="tema-container">
+    <label for="tema">Tema:</label>
+    <select id="tema">
+      <option value="esporte">Esporte</option>
+      <option value="comida">Comida</option>
+      <option value="animais">Animais</option>
+      <option value="objetos">Objetos</option>
+    </select>
+  </div>
+
+  <div class="game-container">
+    <canvas id="forca" width="200" height="200"></canvas>
+    
+    <div id="palavra"></div>
+    <div id="letras"></div>
+    <p id="erros-letras"></p> <!-- vazio inicialmente -->
+    <p id="mensagem"></p>
+    <button id="restart">Reiniciar</button>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
